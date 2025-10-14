@@ -1,0 +1,10 @@
+{
+    "staff_id": 101,
+    "sitting_seconds": 41.65,
+    "mobile_seconds": 104.97,
+    "teaching_seconds": 35.59,
+    "total_duration_seconds": 182.21,
+    "frames_processed": 109,
+    "fps": 30.008887050310314,
+    "processing_time_s": 101.92
+}

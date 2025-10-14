@@ -1,0 +1,11 @@
+{
+    "staffId": 1,
+    "sittingSeconds": 42,
+    "mobileSeconds": 105,
+    "teachingSeconds": 36,
+    "entryTime": "2025-10-14T10:00:00",
+    "exitTime": "2025-10-14T10:03:00",
+    "date": "2025-10-14",
+    "time": "2025-10-14T10:08:00",
+    "totalDurationInClass": 182
+}
